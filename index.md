@@ -1,11 +1,11 @@
 ---
 title: 雪だるまを LaTeX に閉じ込める方法
 description: |
-  任意雪だるまをLaTeXで手軽に持ち運ぼう
+  任意雪だるまを LaTeX で手軽に持ち運ぼう
 author: tairahikaru
 lang: ja
 date: 2026-12-15
-lastmodified: 2026-12-15
+lastmodified: 2026-12-18
 source: https://github.com/tairahikaru/texadvent2026/blob/main/index.md
 license: https://creativecommons.org/licenses/by-sa/4.0/
 comment: https://github.com/tairahikaru/texadvent2026/issues/1
@@ -25,6 +25,7 @@ header-includes: |
 
 これは、『[TeX ＆ LaTeX Advent Calendar 2026](https://adventar.org/calendars/13419)』の 15 日目の記事です。
 昨日は hidaruma さんの、「[BPIL の適用が効果的な箇所とそうでない箇所](https://zenn.dev/docs_and_markup/articles/69510d0eb1f203)」でした。
+16 日は清水　団 Dan Shimizu さんの「[Rust 製 TeX「texres」v0.7.10 で LuaTeX-ja が使えるようになった：日本語の文書をもう一度確かめる](https://zenn.dev/dannchu/articles/texres-v0710-luatexja)」です。
 
 # LaTeX で雪だるまを出す方法
 
@@ -294,7 +295,7 @@ filecontents 環境を諦めるのも手ですが、ここではもう少し楽�
 
 # おわり
 
-（人間には）ちょっと読みにくい LaTeX ファイルはこうして作られたのでした。
+ずっと一緒だよ
 
 # 権利情報
 
